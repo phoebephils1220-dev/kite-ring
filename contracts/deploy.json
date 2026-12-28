@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "KiteRing81f4",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
